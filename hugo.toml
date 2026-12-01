@@ -254,12 +254,16 @@ enableRobotsTXT = true
   [security.funcs]
     getenv = ['^HUGO_', '^CI$']
 
-  [security.http]
-    mediaTypes = ['^application/json$',
-                  '^application/json;\s?charset=[uU][tT][fF]-8$',
-                  '^application/ld\+json;charset=[uU][tT][fF]-8$',
-                  '^application/sparql-results\+json;\s?charset=[uU][tT][fF]-8$',
-                  '^application/sparql-results\+json$']
+    [security.http]
+      mediaTypes = [
+        '^application/json$',
+        '^application/json;\s?charset=[uU][tT][fF]-8$',
+        '^application/ld\+json$',
+        '^application/ld\+json;\s?charset=[uU][tT][fF]-8$',
+        '^application/sparql-results\+json$',
+        '^application/sparql-results\+json;\s?charset=[uU][tT][fF]-8$'
+      ]
+
     methods = ['(?i)GET|POST']
     proxyFromEnvironment = false
     urls = ['^https://unpkg\.com/.*',
