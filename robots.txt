@@ -1,5 +1,7 @@
 User-agent: *
 
+Disallow: /accessibility/
+
 Disallow: /privacy/
 
 
@@ -10,6 +12,5 @@ Disallow: /*.json$
 Disallow: /*.xml$
 
 Sitemap: https://flugzeugbesteck.projektemacher.org/sitemap.xml
-
 
 llms-txt: https://flugzeugbesteck.projektemacher.org/llms.txt
